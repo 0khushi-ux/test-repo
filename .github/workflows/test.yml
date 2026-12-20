@@ -3,8 +3,7 @@ on: workflow_dispatch
 jobs:  
   first-job:
     run-on: ubuntu-latest
-    
     steps: 
      - name: Github actions
-      run: echo "hey there"
+       run: echo "hey there"
   
